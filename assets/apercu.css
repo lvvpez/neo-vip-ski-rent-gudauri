@@ -1,4 +1,4 @@
-/* Aperçus — compléments au design d'Eva (style.css) */
+/* Aperçus — compléments au design de base (style.css) */
 @media (min-width:1081px){.nav-cta .btn-wa{display:inline-flex}}
 .brand span{font-stretch:106%}
 .brand small{display:block;font:600 11px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-top:4px}
