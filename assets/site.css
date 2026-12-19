@@ -1,0 +1,82 @@
+/* NEO VIP — habillage sur la base d'Eva : noir, acier, brique ; Oswald en capitales, Inter */
+.skin-neo h1,.skin-neo h2,.skin-neo h3{font-family:var(--serif);font-weight:700;letter-spacing:.005em;line-height:1.02;text-transform:uppercase}
+.skin-neo h1{font-size:clamp(2.5rem,5.4vw,4.9rem);max-width:15ch}
+@media (min-width:981px){.skin-neo .hero.tall{min-height:max(560px,calc(100svh - 170px))}.skin-neo .hero.tall .wrap{padding-bottom:110px}}
+.skin-neo h2{font-size:clamp(2rem,4vw,3.2rem)}
+.skin-neo h3{font-size:1.35rem;letter-spacing:.02em}
+.skin-neo h1 em,.skin-neo h2 em{font-style:normal;color:var(--mint)}
+.skin-neo .section:not(.on-dark) h2 em{color:var(--lagoon)}
+.skin-neo .cta h2 em{color:var(--mint)}
+.skin-neo .eyebrow{font:700 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--lagoon)}
+.skin-neo .hero .eyebrow,.skin-neo .on-dark .eyebrow{color:var(--mint)}
+.skin-neo .eyebrow .depth{display:none}
+.skin-neo .btn{border-radius:10px;font-weight:700;letter-spacing:.01em}
+.skin-neo .hero::after{background:linear-gradient(90deg,rgba(10,10,12,.45) 0%,rgba(10,10,12,.25) 46%,rgba(10,10,12,.08) 80%),linear-gradient(180deg,rgba(10,10,12,.3) 0%,rgba(10,10,12,0) 28%,rgba(10,10,12,.15) 70%,rgba(10,10,12,.5) 100%)}
+@media (max-width:760px){.skin-neo .hero::after{background:linear-gradient(180deg,rgba(10,10,12,.3) 0%,rgba(10,10,12,.05) 22%,rgba(10,10,12,.2) 45%,rgba(10,10,12,.5) 68%,rgba(10,10,12,.7) 100%)}
+.skin-neo .hero.short::after{background:linear-gradient(180deg,rgba(10,10,12,.5) 0%,rgba(10,10,12,.34) 28%,rgba(10,10,12,.7) 56%,rgba(10,10,12,.93) 100%)}}
+.skin-neo .brand{gap:10px}
+.skin-neo .brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.85)}
+.skin-neo .brand span{font-family:var(--serif);font-weight:700;font-size:1.35rem;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+.skin-neo .brand small{font-size:10px;letter-spacing:.2em;margin-top:3px}
+.skin-neo .lang{font:700 13px/1 var(--sans);letter-spacing:.08em;padding:9px 11px;border:1px solid currentColor;border-radius:8px;color:inherit;text-decoration:none;opacity:.85}
+.skin-neo .site-header.solid{background:rgba(247,247,246,.96)}
+.skin-neo .site-header.solid .brand img{border-color:var(--ink)}
+/* preuve sous le titre : leur photo Instagram + faits publiés */
+.skin-neo .proof{display:flex;align-items:center;gap:12px;margin:22px 0 0;font-size:14.5px;color:rgba(255,255,255,.88)}
+.skin-neo .proof img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #fff;flex:none}
+.skin-neo .proof a{color:#fff;font-weight:600;text-decoration:none}
+.skin-neo .proof span{display:block;font-size:13px;color:rgba(255,255,255,.7)}
+.skin-neo .hero .lead{max-width:44ch}
+/* le choix du set en 2 gestes, collé sous le haut de page (Ski Butlers / Black Tie) */
+.skin-neo .picker-wrap{position:relative;z-index:5;margin-top:40px}
+.skin-neo .picker{background:#fff;border-radius:18px;box-shadow:0 2px 4px rgba(0,0,0,.06),0 24px 50px -18px rgba(0,0,0,.35);padding:22px;display:grid;grid-template-columns:1.1fr 1.3fr auto;gap:18px 26px;align-items:end}
+.skin-neo .picker fieldset{border:0;margin:0;padding:0;min-width:0}
+.skin-neo .picker legend{font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;padding:0}
+.skin-neo .picker legend b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;letter-spacing:0;margin-right:8px}
+.skin-neo .seg{display:flex;gap:8px;flex-wrap:wrap}
+.skin-neo .seg label{position:relative;flex:1 1 0;min-width:0}
+.skin-neo .seg input{position:absolute;opacity:0;inset:0}
+.skin-neo .seg span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;font:600 15px/1.15 var(--sans);text-align:center;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.skin-neo .seg svg{width:20px;height:20px;flex:none}
+.skin-neo .seg input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.skin-neo .seg input:focus-visible+span{outline:3px solid var(--mint);outline-offset:2px}
+.skin-neo .picker .go{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.skin-neo .picker .go .btn{min-height:52px;white-space:nowrap}
+.skin-neo .picker .go small{font-size:12.5px;color:var(--muted);text-align:center}
+@media (max-width:980px){.skin-neo .picker{grid-template-columns:1fr}.skin-neo .picker-wrap{margin-top:24px}}
+/* bande de faits (Eva .trust) */
+.skin-neo .trust{background:var(--ink)}
+.skin-neo .trust svg{color:var(--mint)}
+/* cartes de set */
+.skin-neo .card{box-shadow:none;border:1px solid var(--line);border-radius:16px}
+.skin-neo .card .media{aspect-ratio:16/10}
+.skin-neo .card h3{font-size:1.9rem}
+.skin-neo .badge{background:var(--ink);color:#fff;font-weight:600}
+.skin-neo .kit{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skin-neo .kit li{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:99px;background:var(--sand);font:600 14px/1 var(--sans)}
+.skin-neo .kit svg{width:15px;height:15px;color:var(--lagoon)}
+.skin-neo .card .foot .btn{min-height:46px}
+.skin-neo .price{font-family:var(--serif);text-transform:uppercase;letter-spacing:.02em}
+/* étapes (Eva .path) */
+.skin-neo .path{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:860px){.skin-neo .path{grid-template-columns:1fr}}
+.skin-neo .path li{box-shadow:none;border:1px solid var(--line)}
+.skin-neo .path li::before{color:var(--lagoon);font-family:var(--serif);font-size:3rem}
+/* bande sombre */
+.skin-neo .bg-deep{background:var(--deep)}
+.skin-neo .incl li{background:var(--deep)}
+.skin-neo .split-media img{border-radius:16px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.skin-neo .hours{list-style:none;margin:22px 0 0;padding:4px 20px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.skin-neo .hours li{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
+.skin-neo .hours li:last-child{border-bottom:0}
+.skin-neo .hours li span:first-child{font:700 12.5px/1.6 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.skin-neo .hours li span:last-child{font-weight:600;text-align:right}
+.skin-neo .nw{white-space:nowrap}
+.skin-neo .faq summary{font-family:var(--sans);font-weight:700}
+.skin-neo .ptable thead th{background:var(--ink)}
+.skin-neo .ptable td.p{font-family:var(--serif);text-transform:uppercase}
+.skin-neo .book-card{background:var(--ink)}
+.skin-neo .sets-r .card h3{font-size:1.6rem}
+.skin-neo .hero.short .eyebrow{color:#fff;opacity:.9}
+.skin-neo .credits{font-size:.78rem;opacity:.7;margin-top:10px;max-width:90ch}
+.skin-neo .hero.short{min-height:min(62vh,560px)}
