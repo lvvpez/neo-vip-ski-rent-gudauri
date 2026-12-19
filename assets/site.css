@@ -68,6 +68,7 @@
 .skin-neo .split-media img{border-radius:16px;width:100%;aspect-ratio:4/3;object-fit:cover}
 .skin-neo .hours{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .skin-neo .hours li{display:flex;flex-direction:column;gap:4px;padding:16px 18px;background:var(--cream);border:1px solid var(--line);border-radius:12px}
+.skin-neo .hours li svg{width:20px;height:20px;flex:none}
 .skin-neo .hours li span:first-child{font:700 11px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .skin-neo .hours li span:last-child{font-weight:600;font-size:15px;color:var(--ink)}
 .skin-neo .nw{white-space:nowrap}
