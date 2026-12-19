@@ -3,11 +3,10 @@
 .brand span{font-stretch:106%}
 .brand small{display:block;font:600 11px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-top:4px}
 
-/* bandeau « preview » : pastille discrète */
-.preview-bar{position:fixed;left:14px;bottom:14px;z-index:60;background:rgba(12,36,39,.86);color:#fff;font:500 12px/1.3 var(--sans);
-  padding:8px 12px;border-radius:99px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);max-width:calc(100% - 28px)}
+/* bandeau « preview » : barre fine en pied (flux, pas fixe) */
+.preview-bar{background:rgba(12,36,39,.92);color:rgba(255,255,255,.86);font:500 11px/1.4 var(--sans);
+  padding:10px 16px;text-align:center;letter-spacing:.04em}
 .preview-bar strong{font-weight:700}
-@media (max-width:760px){.preview-bar{position:static;border-radius:0;text-align:center;max-width:none;background:#06120f;padding:12px 14px 96px}}
 
 /* notes / avis */
 .rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,380px));gap:18px}
